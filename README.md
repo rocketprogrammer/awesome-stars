@@ -47,6 +47,7 @@
 
 ## ActionScript 
 
+- [screamingeepy/experiments](https://github.com/screamingeepy/experiments) - 
 - [loonaticx/ToontownSWFAssets](https://github.com/loonaticx/ToontownSWFAssets) - An archive of all publicly accessible Toontown SWF files, including all of their asset files!
 
 ## Batchfile 
@@ -200,7 +201,7 @@
 - [emscripten-core/emscripten](https://github.com/emscripten-core/emscripten) - Emscripten: An LLVM-to-WebAssembly Compiler
 - [DarthTon/Xenos](https://github.com/DarthTon/Xenos) - Windows dll injector
 - [paolo-projects/auto-unlocker](https://github.com/paolo-projects/auto-unlocker) - Unlocker for VMWare macOS
-- [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader) - 
+- [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader) - Homebrew Nintendo Switch sysmodule that uploads screenshots to a server
 - [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) - Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
 - [AaronFeng753/Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) - Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x,  Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRN
 - [tpoechtrager/osxcross](https://github.com/tpoechtrager/osxcross) - MacOS Cross-Toolchain for Linux and *BSD
@@ -418,6 +419,7 @@
 
 ## Others 
 
+- [screamingeepy/spa-expanded](https://github.com/screamingeepy/spa-expanded) - 
 - [CoolZeroNL/Latest-NPAPI-Browsers](https://github.com/CoolZeroNL/Latest-NPAPI-Browsers) - Google Chrome 44.0.2403.157, the final version with NPAPI, for Windows
 - [Crown0815/Forgejo-runner-windows-builder](https://github.com/Crown0815/Forgejo-runner-windows-builder) - A for-windows compiled version of the forgejo runner.
 - [amazon-oss/releases](https://github.com/amazon-oss/releases) - 
@@ -478,6 +480,7 @@
 
 ## Python 
 
+- [screamingeepy/create-a-fairy-expanded](https://github.com/screamingeepy/create-a-fairy-expanded) - 
 - [screamingeepy/backend_2](https://github.com/screamingeepy/backend_2) - 
 - [ttoff/toontown-realms](https://github.com/ttoff/toontown-realms) - 
 - [ARahim3/kaggle-tpu-lab](https://github.com/ARahim3/kaggle-tpu-lab) - Frontier-class open models on a free Kaggle TPU v5e-8: GLM-5.3-Flash 320B MoE (~165 tok/s, our own JAX engine) and Qwen3.8-27B bf16 (~130 tok/s), 262k context, prefix caching. Works with Claude Code, 
@@ -594,7 +597,7 @@
 - [StarrFox/wizki](https://github.com/StarrFox/wizki) - python library for various ki systems
 - [Team-Neptune/DeepSea](https://github.com/Team-Neptune/DeepSea) - The new All-in-One CFW package for the Nintendo Switch.
 - [lovvskillz/python-discord-webhook](https://github.com/lovvskillz/python-discord-webhook) - execute discord webhooks
-- [bakatrouble/sys-screenuploader-servers](https://github.com/bakatrouble/sys-screenuploader-servers) - 
+- [bakatrouble/sys-screenuploader-servers](https://github.com/bakatrouble/sys-screenuploader-servers) - Server implementations for sys-screenuploader (Telegram chat and local directory)
 - [NathaanTFM/ttotp](https://github.com/NathaanTFM/ttotp) - Python OTP for Toontown Anesidora
 - [rocketprogrammer/DPackUtils](https://github.com/rocketprogrammer/DPackUtils) - Quickly written packer/unpacker for DPack found in the Disney website assets.
 - [open-toontown/open-toontown](https://github.com/open-toontown/open-toontown) - Open source Toontown Online, based on the latest version of Disney's Toontown Online (sv1.0.47.38).
