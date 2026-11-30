@@ -373,6 +373,7 @@
 - [QuasarApp/CQtDeployer](https://github.com/QuasarApp/CQtDeployer) - This project is used to deploy applications written using QML, qt or other С / С++ frameworks.
 - [madduci/docker-msvc-cpp](https://github.com/madduci/docker-msvc-cpp) - Dockerized Visual C++ environment with wine
 - [skypjack/uvw](https://github.com/skypjack/uvw) - Header-only, event based, tiny and easy to use libuv wrapper in modern C++ - now available as also shared/static library!
+- [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader) - Homebrew Nintendo Switch sysmodule that uploads screenshots to a server
 
 ## crawler 
 
@@ -702,6 +703,7 @@
 - [exelix11/SysDVR](https://github.com/exelix11/SysDVR) - Stream switch games to your PC via USB or network
 - [misson20000/twili](https://github.com/misson20000/twili) - Homebrew debug monitor for the Nintendo Switch.
 - [Team-Neptune/DeepSea](https://github.com/Team-Neptune/DeepSea) - The new All-in-One CFW package for the Nintendo Switch.
+- [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader) - Homebrew Nintendo Switch sysmodule that uploads screenshots to a server
 - [SunResearchInstitute/SwitchPresence-Rewritten](https://github.com/SunResearchInstitute/SwitchPresence-Rewritten) - Nintendo Switch sysmodule server for PresenceClient!
 
 ## html 
@@ -989,6 +991,9 @@
 
 ## others 
 
+- [screamingeepy/create-a-fairy-expanded](https://github.com/screamingeepy/create-a-fairy-expanded) - 
+- [screamingeepy/experiments](https://github.com/screamingeepy/experiments) - 
+- [screamingeepy/spa-expanded](https://github.com/screamingeepy/spa-expanded) - 
 - [Leviidev/Henge](https://github.com/Leviidev/Henge) - Emulate macOS on iOS and iPadOS
 - [screamingeepy/backend_2](https://github.com/screamingeepy/backend_2) - 
 - [ra1ncord/RainTweak](https://github.com/ra1ncord/RainTweak) - 
@@ -1221,8 +1226,6 @@
 - [CloudCityDev/Toontown-macOS-sv1.0.48.6](https://github.com/CloudCityDev/Toontown-macOS-sv1.0.48.6) - 
 - [StarrFox/wizki](https://github.com/StarrFox/wizki) - python library for various ki systems
 - [horta/zlib.install](https://github.com/horta/zlib.install) - ZLIB installer for Windows.
-- [bakatrouble/sys-screenuploader-servers](https://github.com/bakatrouble/sys-screenuploader-servers) - 
-- [bakatrouble/sys-screenuploader](https://github.com/bakatrouble/sys-screenuploader) - 
 - [TheNexusAvenger/Nexus-Relay](https://github.com/TheNexusAvenger/Nexus-Relay) - Relays TCP and UDP traffic to another host.
 - [Atmosphere-NX/Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) - Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.
 - [legitatx/cpi-web-service](https://github.com/legitatx/cpi-web-service) - Web service impl for Club Penguin Island private servers
@@ -1364,6 +1367,7 @@
 - [mongodb/motor](https://github.com/mongodb/motor) - Motor - the async Python driver for MongoDB and Tornado or asyncio
 - [hikari-py/hikari](https://github.com/hikari-py/hikari) - A Discord API wrapper for Python and asyncio built on good intentions.
 - [lovvskillz/python-discord-webhook](https://github.com/lovvskillz/python-discord-webhook) - execute discord webhooks
+- [bakatrouble/sys-screenuploader-servers](https://github.com/bakatrouble/sys-screenuploader-servers) - Server implementations for sys-screenuploader (Telegram chat and local directory)
 - [MagicStack/uvloop](https://github.com/MagicStack/uvloop) - Ultra fast asyncio event loop.
 - [pmp-p/pydk](https://github.com/pmp-p/pydk) - An universal Python/pip+Panda3d build framework for Pythons Everywhere ( and Everyone )
 - [alperensert/capmonster_python](https://github.com/alperensert/capmonster_python) - Capmonster.cloud library for Python3
@@ -1521,6 +1525,7 @@
 ## telegram 
 
 - [TelegramMessenger/Unigram](https://github.com/TelegramMessenger/Unigram) - Telegram for Windows
+- [bakatrouble/sys-screenuploader-servers](https://github.com/bakatrouble/sys-screenuploader-servers) - Server implementations for sys-screenuploader (Telegram chat and local directory)
 
 ## terminal 
 
