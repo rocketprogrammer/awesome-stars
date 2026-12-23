@@ -450,6 +450,7 @@
 
 ## discord 
 
+- [SonaraHQ/SonaLink](https://github.com/SonaraHQ/SonaLink) - Standalone audio sending node for Discord, based on Lavalink
 - [aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) - A patched version of Discord, with bot login & Vencord support
 - [Tyrrrz/DiscordChatExporter](https://github.com/Tyrrrz/DiscordChatExporter) - Saves Discord chat logs to a file
 - [appujet/lavamusic](https://github.com/appujet/lavamusic) - lavalink music bot base in lavalink-client and discord.js v14
@@ -786,6 +787,7 @@
 
 ## kotlin 
 
+- [SonaraHQ/SonaLink](https://github.com/SonaraHQ/SonaLink) - Standalone audio sending node for Discord, based on Lavalink
 - [microg/GmsCore](https://github.com/microg/GmsCore) - Free implementation of Play Services
 - [florisboard/florisboard](https://github.com/florisboard/florisboard) - An open-source keyboard for Android which respects your privacy. Currently in beta.
 - [jellyfin/jellyfin-android](https://github.com/jellyfin/jellyfin-android) - Android Client for Jellyfin
@@ -925,6 +927,7 @@
 
 ## music 
 
+- [SonaraHQ/SonaLink](https://github.com/SonaraHQ/SonaLink) - Standalone audio sending node for Discord, based on Lavalink
 - [appujet/lavamusic](https://github.com/appujet/lavamusic) - lavalink music bot base in lavalink-client and discord.js v14
 - [nukeop/nuclear](https://github.com/nukeop/nuclear) - Streaming music player that finds free music for you
 - [cloudwithax/pomice](https://github.com/cloudwithax/pomice) - The modern Lavalink wrapper designed for discord.py
@@ -993,6 +996,7 @@
 
 ## others 
 
+- [sonolink/sonolink](https://github.com/sonolink/sonolink) - A high-performance Lavalink v4 wrapper for Python.
 - [screamingeepy/create-a-fairy-expanded](https://github.com/screamingeepy/create-a-fairy-expanded) - 
 - [screamingeepy/experiments](https://github.com/screamingeepy/experiments) - 
 - [screamingeepy/spa-expanded](https://github.com/screamingeepy/spa-expanded) - 
