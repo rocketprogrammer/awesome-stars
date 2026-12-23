@@ -373,6 +373,7 @@
 
 ## Kotlin 
 
+- [SonaraHQ/SonaLink](https://github.com/SonaraHQ/SonaLink) - Standalone audio sending node for Discord, based on Lavalink
 - [damontecres/Wholphin](https://github.com/damontecres/Wholphin) - An OSS Android TV client for Jellyfin
 - [f-droid/fdroidclient](https://github.com/f-droid/fdroidclient) - Android client application.
 - [whyorean/AuroraStore](https://github.com/whyorean/AuroraStore) - 
@@ -480,6 +481,7 @@
 
 ## Python 
 
+- [sonolink/sonolink](https://github.com/sonolink/sonolink) - A high-performance Lavalink v4 wrapper for Python.
 - [screamingeepy/create-a-fairy-expanded](https://github.com/screamingeepy/create-a-fairy-expanded) - 
 - [screamingeepy/backend_2](https://github.com/screamingeepy/backend_2) - 
 - [ttoff/toontown-realms](https://github.com/ttoff/toontown-realms) - 
