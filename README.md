@@ -155,6 +155,7 @@
 
 ## C++ 
 
+- [vadimgrn/usbip-win2](https://github.com/vadimgrn/usbip-win2) - USB/IP Client for Windows
 - [ra1ncord/RainTweak](https://github.com/ra1ncord/RainTweak) - 
 - [imputnet/helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser
 - [KDE/filelight](https://github.com/KDE/filelight) - Quickly visualize your disk space usage
@@ -245,6 +246,8 @@
 
 ## Go 
 
+- [Diniboy1123/usque](https://github.com/Diniboy1123/usque) - Open-source reimplementation of the Cloudflare WARP client's MASQUE protocol.
+- [windtf/wireproxy](https://github.com/windtf/wireproxy) - Wireguard client that exposes itself as a socks5 proxy
 - [restic/restic](https://github.com/restic/restic) - Fast, secure, efficient backup program
 - [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) - Send push notifications to your phone or desktop using PUT/POST
 - [nektos/act](https://github.com/nektos/act) - Run your GitHub Actions locally 🚀
@@ -626,6 +629,7 @@
 
 ## Rust 
 
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers
 - [infinidysk/infinidysk](https://github.com/infinidysk/infinidysk) - infinidysk - The NzbDAV successor in Rust. Usenet streaming with a FUSE mount, WebDAV server and a SABnzbd-compatible API.
 - [andrewrabert/jellium-desktop](https://github.com/andrewrabert/jellium-desktop) - An unofficial desktop client for Jellyfin
 - [ramensoftware/windhawk](https://github.com/ramensoftware/windhawk) - The customization marketplace for Windows and programs. Customize the taskbar, Start menu, File Explorer and more.
